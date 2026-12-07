@@ -166,7 +166,7 @@ DB_HOST=localhost
 DB_USER=root
 DB_PASSWORD=
 DB_NAME=school_system
-JWT_SECRET=your_secret_key
+JWT_SECRET=my_secret_key
 ```
 
 Use your own database credentials and a secure JWT secret.
